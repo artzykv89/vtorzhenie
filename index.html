@@ -72,7 +72,7 @@
 <div id="game"></div>
 <script>
 (function () {
-  var TOTAL = 14432173, SRC = 'game.js?v=659e90790f';
+  var TOTAL = 14436449, SRC = 'game.js?v=bc04f42387';
   var box = document.getElementById('bootBox'), ring = document.getElementById('ring'), pc = document.getElementById('pc'),
       st = document.getElementById('st'), tip = document.getElementById('tip'), blips = document.querySelectorAll('#boot .blip');
   function fit() { var k = Math.min(innerWidth / 360, innerHeight / 640); box.style.transform = 'scale(' + k + ')'; }
@@ -91,7 +91,7 @@
     st.textContent = f >= 1 ? 'Готовлюсь к бою…' : 'Сканирую сектор… найдено врагов: ' + n;
   }
   // fonts are needed by the game; load them alongside
-  var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'fonts.css?v=659e90790f'; document.head.appendChild(l);
+  var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'fonts.css?v=bc04f42387'; document.head.appendChild(l);
   function run(code) {
     show(1);
     var url = URL.createObjectURL(new Blob([code], { type: 'text/javascript' }));
